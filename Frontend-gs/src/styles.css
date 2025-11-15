@@ -1,0 +1,24 @@
+/* You can add global styles to this file, and also import other style files */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, app-root {
+  height: 100%;
+}
+
+body {
+  @apply bg-gray-50 text-gray-900 antialiased;
+}
+
+/* UX fixes: make labels non-selectable and pointer-friendly */
+label {
+  user-select: none;
+  cursor: pointer;
+}
+
+/* Ensure form controls are interactable */
+input, textarea, select, button {
+  pointer-events: auto;
+}
